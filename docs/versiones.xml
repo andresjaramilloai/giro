@@ -1,0 +1,26 @@
+<?xml version="1.0" standalone="yes"?><!-- sparkle-sign-warning:
+IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
+--><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>Giro</title>
+        <sparkle:bundleIdentifier>ai.andresjaramillo.giro</sparkle:bundleIdentifier>
+        <item>
+            <title>2.3</title>
+            <pubDate>Thu, 24 Dec 2026 17:52:00 -0500</pubDate>
+            <link>https://andresjaramilloai.github.io/giro/</link>
+            <sparkle:version>202612241630</sparkle:version>
+            <sparkle:shortVersionString>2.3</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[## 2.3 beta
+
+- Primera beta para todos.
+- Avisa cuando hay una versión nueva y se actualiza con su permiso.
+]]></description>
+            <enclosure url="https://github.com/andresjaramilloai/giro/releases/download/v2.3/Giro-2.3.dmg" length="11778947" type="application/octet-stream" sparkle:edSignature="i3lU25J6gEcyGUDAO4uEj9wq1klTnYTlfJ+iY/BhK8BViCUCtRwVqypHmlDjVmhGE3HBDgfRlvDmCC84pUKnBA=="></enclosure>
+        </item>
+    </channel>
+</rss><!-- sparkle-signatures:
+edSignature: CyKxWijrWY3TybLufrJHZTmv7bUj9zIBpuOEw2OyjzQCS0eJZiCuL6ENR5d+qTxRrc8248e8Ip4AVc706hkADg==
+length: 1460
+-->
